@@ -1,0 +1,541 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+*{
+padding:0;
+margin:0;
+}
+*{
+padding:0;
+margin:0;
+}
+.main{
+background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/3e4bd046-85a3-40e1-842d-fa11cec84349/web/IN-en-20250818-TRIFECTA-perspective_4bd1b66d-bbb6-4bc6-ba8f-ecbba53a1278_small.jpg");
+height:90vh;
+width:100%;
+position:relative;
+}
+@media only screen and (max-width: 800px) {
+.main{
+width:100%;
+}
+}
+.box{
+height:90vh;
+width:100%;
+
+position:relative;
+}
+.main .nav{
+height:15vh;
+width:100%;
+display:block;
+position:absolute;
+top:0;
+background-color:black;
+
+margin-right:50vw;
+
+}
+@media (max-width: 1200px){
+  .logo img{
+  width: clamp(90px, 28vw, 140px); 
+  max-height: 60px;                 
+  height: auto;
+  object-fit: contain;
+  top:0;
+}
+.main .nav{
+  height:18vh;
+}
+}
+@media (max-width: 600px){
+  .logo img{
+    width: 80px;
+    max-height: 48px;
+    top:0;
+  }
+}
+@media (min-width: 1200px){
+  .logo img{
+    max-height: 85px;
+  }
+  .main .nav{
+    height:15vh;
+  }
+  .box{
+    height:40vh;
+  }
+  .overlay{
+    height:80vh;
+    width:100%;
+  }
+  
+}
+.logo{
+margin-left:10vw;
+display:flex;
+top:0;
+}
+.language{
+height: 5vh;
+width: 7.6vw;
+
+
+margin-left:20vw;
+border:0.1vh solid white;
+border-radius:0.5vh;
+}
+@media only screen and (max-width: 800px) {
+.language{
+height:4vh;
+width:15vw;
+margin-left:20vw;
+border:0.1vh solid white;
+border-radius:0.5vh;
+
+}
+}
+.lang-opt{
+  height: 5vh;
+line-height: 1;
+color:white;
+ font-size: clamp(0.75rem, 1.6vw, 1rem);
+font-weight:600;
+background-color:black;
+margin-top:0;
+
+}
+@media only screen and (max-width: 800px) {
+.lang-opt{
+height:4vh;
+width:15vw;
+
+font-size:2vh;
+font-weight:200;
+}
+}
+.sign{
+height: 5vh;
+width:7vw;
+color:white;
+
+margin-left:1vw;
+background-color:red;
+text-align:center;
+align-items:center;
+justify-content:center;
+display:flex;
+font-weight:600;
+font-size:2.5vh;
+border-radius:0.5vh;
+overflow-y:auto;
+scrollbar-width: none; 
+
+
+}
+
+
+@media only screen and (max-width: 800px) {
+.sign{
+height:4vh;
+width:12vw;
+
+}
+}
+
+.sign:hover{
+background-color:rgba(229, 9, 20, 0.8);
+
+}
+
+
+.overlay{
+width:100%;
+height:80vh;
+top:0;
+bottom:0;
+right:0;
+left:0;
+background-color:rgba(0,0,0,0.65);
+position:absolute;
+z-index:1;
+display:flex;
+flex-direction:column;
+}
+.f-line{
+height:10vh;
+color:white;
+z-index:2;
+font-weight:800;
+font-size:8vh;
+margin-top:25vh;
+text-align:center;
+position:relative;
+overflow-y:auto;
+scrollbar-width: none; 
+}
+.s-line{
+color:white;
+z-index:2;
+font-weight:800;
+font-size:7.5vh;
+text-align:center;
+position:relative;
+overflow-y:auto;
+}
+.th-line{
+color:white;
+z-index:2;
+font-weight:800;
+font-size:3vh;
+text-align:center;
+position:relative;
+overflow-y:auto;
+}
+@media (min-width: 1200px){
+.trend{
+ background-color:black;
+ z-index:6;
+}
+}
+.membership{
+height:10vh;
+width:28vw;
+color:white;
+text-align:center;
+background-color:red;
+border-radius:0.5vh;
+position:relative;
+z-index:2;
+margin-left:35vw;
+margin-top:3vh;
+font-size:4vh;
+font-weight:600;
+padding-top:2vh;
+padding-bottom:2vh;
+overflow-y:auto;
+  scrollbar-width: none; 
+}
+.movies{
+height:60vh;
+
+background-color:black;
+display:flex;
+padding-left:15vw;
+padding-top:3vw;
+gap:5vw;
+
+}
+
+.top1{
+height:40vh;
+width:10vw;
+background-image:url("https://th.bing.com/th/id/OIP.a3fuFI9qqrNhfL4MqPXotQHaK_?o=7&cb=12rm=3&rs=1&pid=ImgDetMain&o=7&rm=3");
+background-size:cover;
+background-position:center;
+display:flex;
+position:relative;
+}
+.num1{
+height:10vh;
+width:4vw;
+background-image:url("https://www.netflix.com/tudum/top10/images/big_numbers/1.png");
+background-size:cover;
+background-position:center;
+position:absolute;
+margin-top:25vh;
+
+
+}
+.top2{
+height:40vh;
+width:10vw;
+background-image:url("https://www.telugubulletin.com/wp-content/uploads/2025/01/Hit3.jpeg");
+background-size:cover;
+background-position:center;
+position:relative;
+
+}
+.num2{
+height:10vh;
+width:4vw;
+background-image:url("https://www.pngall.com/wp-content/uploads/2/2-Number-PNG-Free-Download.png");
+background-size:cover;
+background-position:center;
+position:absolute;
+margin-top:25vh;
+
+
+}
+.top3{
+height:40vh;
+width:10vw;
+background-image:url("https://i.pinimg.com/originals/8e/c4/79/8ec479bfe69b22cb83166c0f0a8d8f71.jpg");
+background-size:cover;
+background-position:center;
+position:relative;
+
+}
+.num{
+height:10vh;
+width:4vw;
+
+background-size:cover;
+background-position:center;
+position:absolute;
+margin-top:25vh;
+color:black;
+font-size:10vh;
+font-weight:800;
+font-family: 'Bebas Neue', 'Graphique', Arial, sans-serif;
+margin-right:10vw;
+  background: linear-gradient(90deg, #fff 70%, #c9c9c9 100%);
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: 2px 3px 12px rgba(20,20,20,0.35);
+  line-height: 1;
+  z-index: 2;
+
+
+}
+.top4{
+height:40vh;
+width:10vw;
+background-image:url("https://images.filmibeat.com/ph-big/2024/11/know-how-much-kapil-sharma-charges-per-episode-for-his-netflix-special-the-great-indian-kapil-show1732346056_0.jpg");
+background-size:cover;
+background-position:center;
+position:relative;
+
+}
+.top5{
+height:40vh;
+width:10vw;
+background-image:url("https://asset-2.tstatic.net/tribunnews/foto/bank/originals/Poster-Squid-Game-2-fewrtyuio.jpg");
+background-size:cover;
+background-position:center;
+position:relative;
+
+
+}
+
+
+@media screen and (max-width: 800px) {
+.top1,.top2,.top3,.top4,.top5{
+height:25vh;
+width:50vw;
+}
+.num{
+margin-top:15vh;
+width:8vw;
+}
+.movies{
+height:30vh;
+}
+}
+.angl{
+height:40vh;
+width:10vw;
+color:white;
+font-size:5vh;
+padding-top:20vh
+}
+.trend{
+
+color:white;
+font-weight:600;
+font-size:4vh;
+background-color:black;
+z-index:2;
+padding-top:5vh;
+padding-left:10vw;
+}
+.more{
+height:auto;
+color:white;
+font-weight:600;
+font-size:4vh;
+background-color:black;
+z-index:2;
+padding-left:10vw;
+}
+
+.reasons{
+height:auto;
+flex-wrap:wrap;
+background-color:black;
+display:flex;
+padding-left:10vw;
+padding-top:4vh;
+gap:1vw;
+overflow-y:auto;
+scrollbar-width: none; 
+padding-right: 2vw;
+}
+@media (max-width:800px ) {
+  .reasons {
+    flex-direction:column;
+width:auto;  
+ }
+}
+
+
+@media (max-width:800px)
+{
+.tv,.download,.watch,.create{ width:100%; max-width:none; }
+}
+
+.tv,.download,.watch,.create{
+  
+  flex: 1 1 260px;
+  max-width: 360px;
+  min-height: 20px;
+  padding:1.5rem;
+  border-radius:12px;
+  color:rgb(180,180,180);
+  background-color:rgba(0,0,119,0.46);
+   padding:1.5rem 2.5rem 1.5rem 1.5rem;
+   position:relative;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:flex-start;
+  gap:.75rem;
+  position:relative;
+}
+.download h2{
+  /* responsive heading size: min 1.2rem, scales with viewport, max 2rem */
+  font-size: clamp(1.2rem, 2vw, 2rem);
+  line-height: 1.1;
+  margin: 0 0 0.5rem 0;
+  color: #fff; /* optional */
+}
+/* optional stronger override on very small screens */
+@media (max-width: 400px){
+  .download h2{ font-size: 1rem; }
+}
+  .icon, .icon1, .icon2, .icon3{
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  font-size: clamp(1.6rem, 3.5vw, 3.2rem);
+  color: #ff6b9a;
+  line-height: 1;
+  pointer-events: none; /* icon won't capture clicks if you want clicks on card */
+  display: inline-block;
+}
+@media (max-width: 800px) {
+  .icon, .icon1, .icon2, .icon3{
+    font-size: clamp(1.4rem, 8vw, 2.6rem);
+    align-self:flex-start; /* place icon under/with text on narrow screens */
+  }
+}
+
+h2{
+color:white;
+}
+
+.ques{
+
+color:white;
+font-weight:600;
+font-size:4vh;
+background-color:black;
+z-index:2;
+padding-left:10vw;
+padding-bottom:5vh;
+}
+.faq{
+padding:1rem 0 3rem;
+  background-color:black;
+}
+.ques1{
+width: min(95%, 900px);
+  margin: .2rem auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:3rem;
+  font-size: 2.5rem;
+  background:rgb(60,60,60);
+  color:white;
+  font-weight:600;
+  border-radius:6px;
+
+}
+.ques1:hover{
+background-color:rgb(90, 90, 90);
+}
+@media (max-width: 800px) {
+ .ques1{ width:90%; margin: .7rem auto; font-size:1rem; }
+}
+
+
+
+.membership1{
+height:10vh;
+width:28vw;
+color:white;
+text-align:center;
+background-color:red;
+border-radius:0.5vh;
+position:relative;
+z-index:2;
+margin-left:10vw;
+margin-top:3vh;
+font-size:4vh;
+font-weight:600;
+padding-top:2vh;
+padding-bottom:2vh;
+overflow-y:auto;
+  scrollbar-width: none; 
+
+}
+.membership1:hover{
+background-color:rgba(229, 9, 20, 0.8);
+
+
+}
+.membership:hover{
+background-color:rgba(229, 9, 20, 0.8);
+
+}
+
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

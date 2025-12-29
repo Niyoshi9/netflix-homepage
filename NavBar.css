@@ -1,0 +1,105 @@
+/* NavBar styles (adjusted logo size) */
+:root{
+	--nav-height: 72px;
+	--nav-bg: rgba(20,20,20,0.85);
+	--accent: #e50914;
+	--text: #ffffff;
+}
+
+/* Top-level navbar */
+.nav{
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: var(--nav-height);
+	display: flex;
+	align-items: center; /* vertically center children */
+	justify-content: space-between; /* logo left, controls right */
+	padding: 0 1.5rem;
+	background: linear-gradient(180deg, var(--nav-bg) 0%, rgba(20,20,20,0.55) 60%, transparent 100%);
+	color: var(--text);
+	z-index: 1000;
+	box-sizing: border-box;
+}
+
+/* Logo area */
+.logo{
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.logo-img{
+	/* Larger logo to match Netflix proportions */
+	height: 56px;
+	width: auto;
+	display: block;
+	transition: height 150ms ease;
+}
+
+/* Controls on the right (language + sign) */
+.controls{
+	display: flex;
+	align-items: center; /* vertical center */
+	gap: 0.75rem;
+}
+
+.language{
+	display: flex;
+	align-items: center;
+}
+
+.lang-opt{
+	color: var(--text);
+	background: transparent;
+	border: 1px solid rgba(255,255,255,0.12);
+	padding: 6px 10px;
+	border-radius: 4px;
+	font-weight: 600;
+	font-size: 0.95rem;
+	-webkit-appearance: none;
+	appearance: none;
+	cursor: pointer;
+}
+
+.sign{
+	background-color: var(--accent);
+	color: white;
+	padding: 8px 12px;
+	border-radius: 4px;
+	font-weight: 700;
+	font-size: 0.95rem;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	border: 0;
+	transition: background-color 160ms ease, transform 120ms ease;
+}
+
+.sign:hover{
+	background-color: rgba(229,9,20,0.95);
+	transform: translateY(-1px);
+}
+
+/* Medium screens */
+@media (max-width: 920px){
+	.logo-img{ height: 48px; }
+	.nav{ height: 64px; }
+}
+
+/* Small screens: reduce paddings & hide language if space is tight */
+@media (max-width: 520px){
+	.nav{ padding: 0 0.75rem; }
+	.logo-img{ height: 36px; }
+	.lang-opt{ display: none; }
+	.sign{ padding: 7px 10px; font-size: 0.9rem; }
+}
+
+/* Utility scrolled state (JS can toggle .scrolled on .nav) */
+.nav.scrolled{
+	background: var(--nav-bg);
+	box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
